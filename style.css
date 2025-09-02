@@ -1,0 +1,33 @@
+video
+{
+    border-radius: 20px;
+    width: 500px;
+    height: 700px;
+    
+}
+image{
+  heiht:700px;
+  width: 500px;
+}
+body
+{
+  background-color: aquamarine;
+}
+table{
+  border: 2px solid black;
+}
+a{
+  background-color: rgb(239, 177, 204);
+}
+p{
+  background-color: blanchedalmond;
+}
+span{
+  background-color: beige;
+}
+.red{
+  background-color: yellow;
+}
+#firstdiv{
+  background-color: red;
+}
